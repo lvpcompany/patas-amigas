@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patas Amigas — E-book gratuito</title>
+<style>
+:root{--g:#f5c04a;--g2:#ff9d1f;--d:#120b05;--c:#1d1309;--tx:#fbefd6}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#4a2a0f 0%,var(--d) 60%);color:var(--tx);min-height:100vh;overflow-x:hidden}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+.hero{position:relative;border-radius:22px;overflow:hidden;min-height:620px;display:flex;align-items:flex-end;perspective:1000px;box-shadow:0 30px 80px #000a,0 0 0 1px #f5c04a33}
+.hero .bg{position:absolute;inset:-4%;background:url(capa.jpg) center/cover;transform:translateZ(0) scale(1.08);transition:transform .15s}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#120b0555 0%,#120b0500 30%,#120b05f2 85%)}
+.hc{position:relative;z-index:2;padding:26px 22px 28px;width:100%}
+.brand{font:700 15px Georgia;letter-spacing:3px;text-transform:uppercase;color:var(--g)}
+h1{font:900 clamp(38px,9vw,58px)/1 Georgia,serif;margin:10px 0 12px;color:#fff;text-shadow:0 4px 24px #000}
+h1 em{color:var(--g);font-style:normal}
+.hc p{font-size:18px;line-height:1.45;margin:0 0 18px;color:#f3dfb8}
+.book{position:absolute;right:16px;top:20px;width:120px;height:165px;z-index:3;transform:rotateY(-24deg) rotateX(6deg);transform-style:preserve-3d;background:linear-gradient(135deg,#3a2410,#7a4b14);border-radius:4px 10px 10px 4px;box-shadow:-8px 10px 24px #000b,inset 4px 0 0 #00000066;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font:900 17px/1.1 Georgia;color:var(--g);animation:float 4s ease-in-out infinite}
+.book small{font:600 9px Arial;color:#fbe9c0;margin-top:6px;letter-spacing:1px}
+@keyframes float{50%{transform:rotateY(-24deg) rotateX(6deg) translateY(-8px)}}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:19px;color:#1b1209;padding:17px;border-radius:14px;background:linear-gradient(180deg,#ffd978,var(--g2));box-shadow:0 8px 0 #9a5a07,0 16px 30px #0009;transition:.12s;border:0;width:100%}
+.btn:active{transform:translateY(6px);box-shadow:0 2px 0 #9a5a07,0 6px 14px #0009}
+.sub{font-size:13px;color:#d8bf8a;text-align:center;margin-top:12px}
+.card{background:linear-gradient(160deg,#2a1a0c,var(--c));border:1px solid #f5c04a33;border-radius:18px;padding:20px;margin-top:18px;box-shadow:0 18px 40px #0008}
+h2{font:800 22px Georgia;margin:0 0 8px;color:var(--g)}
+p{line-height:1.55;margin:8px 0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;perspective:900px}
+.pics img{width:100%;border-radius:12px;display:block;transition:transform .3s;transform:rotateY(8deg);box-shadow:0 12px 26px #000a}
+.pics img:nth-child(2){transform:rotateY(-8deg)}.pics img:hover{transform:rotateY(0) scale(1.04)}
+.plans{display:grid;gap:14px;margin-top:14px;perspective:1000px}
+.plan{position:relative;display:block;text-decoration:none;color:inherit;border-radius:16px;padding:18px 18px 18px 18px;background:linear-gradient(160deg,#3b2410,#22150a);border:2px solid #f5c04a55;transition:transform .15s,box-shadow .15s;transform-style:preserve-3d;box-shadow:0 14px 30px #000a}
+.plan b{font:900 32px Georgia;color:var(--g);display:block}
+.plan span{font-size:14px;color:#e8d3a6}
+.plan i{position:absolute;right:16px;top:50%;transform:translateY(-50%) translateZ(30px);background:var(--g);color:#1b1209;font:800 14px Arial;font-style:normal;padding:11px 16px;border-radius:30px}
+.plan.top{border-color:var(--g2);background:linear-gradient(160deg,#5a3410,#2c1a0a);box-shadow:0 0 0 1px #ff9d1f,0 18px 40px #ff9d1f33}
+.tag{position:absolute;left:16px;top:-12px;background:var(--g2);color:#1b1209;font:800 11px Arial;padding:4px 10px;border-radius:12px;letter-spacing:1px}
+.aviso{background:#ffffff0d;border-left:4px solid var(--g);padding:12px 14px;border-radius:8px;font-size:14px;margin:12px 0}
+.split{display:flex;height:30px;border-radius:9px;overflow:hidden;margin:12px 0;font:700 12px Arial;color:#fff}
+.split div{display:flex;align-items:center;justify-content:center}
+.note{font-size:12.5px;color:#bba577}
+@media(max-width:420px){.book{width:92px;height:128px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.book{animation:none}}
+</style></head><body><div class="wrap">
+
+<div class="hero" id="hero"><div class="bg" id="bg"></div>
+<div class="book"><span>PATAS<br>AMIGAS</span><small>E-BOOK GRÁTIS</small></div>
+<div class="hc">
+<div class="brand">Campanha Patas Amigas</div>
+<h1>Eles não pediram para ficar <em>na rua.</em></h1>
+<p>Guia prático e <b>100% gratuito</b> para ajudar cães e gatos abandonados. Sem cadastro, sem pagar nada.</p>
+<a class="btn" href="ebook.pdf">⬇ BAIXAR E-BOOK GRÁTIS</a>
+<div class="sub">PDF • 8 páginas ilustradas • leitura em 10 minutos</div>
+</div></div>
+
+<div class="card"><h2>O que você vai aprender</h2>
+<p>Como abordar um animal assustado sem se machucar, o que dar (e o que nunca dar) de comer, como proteger do frio e do calor, os sinais de que ele precisa de veterinário e como montar uma rede de proteção no seu bairro.</p>
+<div class="pics"><img src="alimento.jpg" alt="Cachorro comendo"><img src="abrigo.jpg" alt="Cachorro abrigado"></div></div>
+
+<div class="card"><h2>Quer ir além? Contribua</h2>
+<div class="aviso"><b>Isto é uma doação.</b> Você não recebe nenhum produto em troca. O e-book já é seu, de graça, no botão acima. Contribuir é opcional.</div>
+<div class="plans">
+<a class="plan" href="https://pay.cakto.com.br/37k3jk6"><b>R$ 9,90</b><span>Apoia a divulgação do guia</span><i>DOAR</i></a>
+<a class="plan top" href="https://pay.cakto.com.br/s8d5gkx"><span class="tag">MAIS ESCOLHIDO</span><b>R$ 29,90</b><span>Fortalece a doação aos animais</span><i>DOAR</i></a>
+<a class="plan" href="https://pay.cakto.com.br/88hb6wn"><b>R$ 49,90</b><span>Apoiador da campanha</span><i>DOAR</i></a>
+</div></div>
+
+<div class="card"><h2>Para onde vai o seu dinheiro</h2>
+<div class="split"><div style="width:60%;background:#2e7d32">60% doação</div><div style="width:40%;background:#8a4b08">40% anúncios e taxas</div></div>
+<p><b>60%</b> de cada contribuição é doado a uma <b>ONG de proteção animal com CNPJ ativo</b>. O nome da ONG e o comprovante de cada repasse serão publicados nesta página.</p>
+<p><b>40%</b> cobre os anúncios que levam o e-book a mais pessoas e as taxas de pagamento.</p>
+<p class="note">Contribuição voluntária. Pedidos de reembolso em até 7 dias pelo próprio checkout.</p></div>
+
+<p class="note" style="text-align:center;margin-top:18px">© Patas Amigas • Campanha educativa de proteção animal</p>
+</div>
+<script>
+(function(){var h=document.getElementById('hero'),b=document.getElementById('bg');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+h.addEventListener('pointermove',function(e){var r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform='translate('+(-x*22)+'px,'+(-y*22)+'px) scale(1.1)'});
+document.querySelectorAll('.plan').forEach(function(p){p.addEventListener('pointermove',function(e){var r=p.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;p.style.transform='rotateX('+(-y*10)+'deg) rotateY('+(x*10)+'deg) translateZ(8px)'});p.addEventListener('pointerleave',function(){p.style.transform=''})})})();
+</script></body></html>
